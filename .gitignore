@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+powerbi_exports/
+.DS_Store
